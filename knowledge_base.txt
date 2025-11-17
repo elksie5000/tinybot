@@ -1,0 +1,101 @@
+Project Name,Owner,Status,Priority,Start Date
+Carpenter-Castro,Lindsay White,Active,P2,2005-03-24
+"Hammond, Dalton and Wood",Brandon Farmer,Active,P1,2022-08-14
+Williams-Christensen,Sarah Martinez,Complete,P3,2023-06-24
+"Cooper, Kennedy and Green",Sheri Gaines,Planned,P3,2017-12-29
+Arnold Inc,Melvin Barrera,Paused,P2,1974-05-23
+Harmon-Salas,Diane Chavez,Planned,P2,2000-09-21
+Richardson PLC,Marcus Barnes,Active,P3,2009-01-06
+Roach-Santos,Alison Pugh,Paused,P2,1994-02-28
+"Davidson, Jackson and Harris",Andrew Figueroa,Planned,P2,2018-02-15
+Arnold-Williams,Chad Lang,Complete,P2,1993-11-11
+Wise-Dean,Christine Thornton,Active,P2,2000-03-27
+Davila-Arnold,Brian Roberts,Paused,P1,1987-09-27
+West-Gray,Valerie Turner,Active,P2,1991-03-05
+Pratt LLC,Paul Mcdonald,Paused,P1,1971-08-23
+Jones Inc,Kevin Robertson,Planned,P2,2013-12-09
+"Bates, Norris and Mason",Lorraine Ward,Paused,P3,2015-11-01
+"Johnson, Howe and Boyle",Jessica Meyer,Paused,P1,2022-12-24
+Summers Group,Jeremy Stevens,Paused,P2,2000-01-22
+George-Phillips,Carrie Griffin,Paused,P1,2007-04-26
+Lewis Group,Maureen Hubbard,Paused,P1,1996-07-10
+"Woods, Santiago and Mahoney",Rebecca Gray,Paused,P2,2001-02-20
+Brown-Sanchez,Christopher Taylor,Active,P1,1983-05-29
+Spears-Brown,William Gardner,Active,P1,1989-01-08
+"Thompson, Floyd and Noble",Kelly Ortiz,Paused,P3,1995-11-06
+"Murphy, Stewart and Armstrong",James Rangel,Paused,P2,1974-08-12
+Collins LLC,Monica Jackson,Active,P1,1995-03-27
+"Walls, Simmons and Wilson",Yvonne Martinez,Active,P3,1975-01-07
+Moore-Vasquez,Ashley Shea,Active,P3,1996-09-16
+Juarez Ltd,Jessica Johnson,Planned,P1,2015-12-10
+Vargas LLC,Tabitha Miller,Active,P1,1981-02-13
+"Russo, Zimmerman and Mitchell",Julie Reyes,Complete,P3,1978-04-10
+"Medina, Cooper and Stafford",Nicholas Baker,Complete,P1,2018-02-19
+Reeves Ltd,Claudia Bartlett,Paused,P3,2019-11-06
+"Becker, Stewart and Morris",Thomas Mitchell,Paused,P2,1986-02-01
+Foster and Sons,Robert Sanchez,Planned,P1,1994-11-28
+Todd Inc,Christine Hicks,Paused,P3,1970-04-25
+Frye-Williams,Lori Brewer,Paused,P3,2020-01-09
+Norton-Chavez,Ann Saunders,Complete,P1,2005-03-17
+"Hudson, Garcia and Garrison",Robyn Sherman,Complete,P3,2003-07-06
+Norman Ltd,Rachel Ferguson,Active,P2,2020-05-02
+Davenport-Johnson,Robert Roberts,Complete,P2,1985-09-12
+"Carter, Mccoy and Jensen",Ryan Medina,Complete,P2,2003-02-25
+Burgess Ltd,Isabella Wilson,Complete,P1,2010-10-30
+Perry-Bell,Mr. James Thomas,Planned,P2,1975-02-13
+Patrick-Matthews,Daniel Cunningham,Complete,P2,1978-05-06
+Lopez-Perez,Linda Turner,Paused,P2,2009-02-21
+Lee Group,William Hudson,Complete,P1,2017-06-15
+Cherry-Sexton,John Mclaughlin,Active,P1,1999-04-29
+"Pace, Johnson and Henson",Christine Stephens,Complete,P2,2025-07-24
+Sullivan Ltd,Kelly Nelson,Paused,P1,1991-10-06
+Ramos Inc,Joshua Greene,Planned,P3,2015-11-22
+Ward-Stewart,Anna Jackson,Active,P3,1989-06-07
+Bartlett-Wallace,Crystal Wilson,Complete,P2,2024-08-11
+Stephens Inc,John Flores,Active,P2,2014-06-08
+Wang LLC,Jenna Kelly,Paused,P2,2012-11-04
+Salazar-Palmer,Timothy Gonzalez,Paused,P1,1982-12-15
+Jackson-Tyler,David Obrien,Planned,P3,2008-05-19
+Zuniga-Williams,Gabriela Anderson,Paused,P3,2006-12-18
+"Vaughn, Lyons and Garcia",Jonathan Rollins,Planned,P3,2002-02-10
+Newton-Gonzalez,Peter Robinson,Paused,P1,2013-08-08
+Cooper Inc,Mary Lewis,Planned,P3,1991-11-27
+"Lambert, Escobar and Gomez",Lisa Cowan,Complete,P3,2001-09-23
+Chavez Inc,Brandon Paul,Paused,P1,2015-12-12
+May and Sons,Patrick Mueller,Active,P2,2012-07-17
+"Serrano, Hernandez and Crawford",Marissa Lopez,Paused,P2,1975-01-11
+Martin LLC,Michael Schmidt,Planned,P2,1991-12-13
+Moore-Miller,Jennifer Lee,Paused,P2,2021-03-25
+Avery-Brown,Morgan Dixon,Paused,P1,1997-03-03
+House-Wallace,James Jensen,Complete,P1,2013-10-03
+Frank-Medina,Stephanie Johnson,Planned,P1,1996-07-23
+Martin-Blanchard,Sean Perry,Active,P2,2016-04-10
+"Lynch, Payne and Montgomery",Colleen Cardenas,Active,P1,1973-08-24
+"Hensley, Diaz and Buck",Tammy Dalton,Complete,P1,2004-01-18
+Alexander-Morris,Tony Ruiz,Complete,P1,2010-09-26
+"Adams, Singh and Briggs",Scott Rivera,Paused,P1,1999-03-29
+"Oneill, Barnes and Oliver",Mike Meyer,Active,P3,2004-01-09
+"Gilbert, Reid and Wolf",Javier Thomas,Paused,P2,2001-08-20
+Smith-Washington,William Martinez,Planned,P1,1985-11-26
+Gonzalez LLC,Matthew Jimenez,Paused,P2,2016-01-14
+Mathis and Sons,Sean Johnson,Planned,P1,1990-05-19
+Meyer-Ross,Angelica Sparks,Active,P2,2009-12-17
+"Nguyen, Curtis and Day",Jennifer Lowery,Complete,P2,1980-09-20
+Hall-Wells,Charles Mckenzie,Paused,P2,2022-02-09
+Pugh-Johnson,Joseph Wilkins,Paused,P3,2024-05-07
+"Meyers, Watts and Lawson",Michael Dodson,Paused,P3,1979-09-04
+Carroll-Martin,Douglas Dean,Complete,P3,1975-12-29
+Lutz and Sons,Mario Campbell,Planned,P1,1981-08-10
+Andrade Inc,Kelsey Shelton,Paused,P1,1980-04-20
+"Franco, Cain and Brown",Heather Rios,Planned,P3,1997-10-20
+Snyder PLC,Bryan Bryant,Complete,P2,1997-08-19
+"Adams, Flores and Martinez",Kevin Johnson,Paused,P2,1989-12-08
+"Campos, Perez and Williams",Joseph Vasquez,Planned,P2,2016-02-10
+"Clayton, Warner and Armstrong",Robert Nelson,Complete,P3,1984-01-20
+"Weiss, Escobar and Thomas",Mary Cook,Planned,P3,1998-11-28
+"Jennings, Colon and Wilson",Jeffrey Garcia,Complete,P3,1980-03-08
+Dyer-Anderson,Nicholas Wilson,Active,P2,2002-03-16
+"Kent, Jones and Garcia",Gary Davis,Active,P3,2008-02-13
+Sims and Sons,Cathy Sanders,Complete,P2,2001-06-03
+"Williams, Carroll and Sanchez",Jennifer Stephenson,Active,P2,2015-05-04
+"Riley, Burton and Navarro",Sylvia Johnson,Paused,P2,1995-01-21
